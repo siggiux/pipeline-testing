@@ -1,0 +1,12 @@
+{
+  "name": "pipeline-testing",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build:tokens": "node build-tokens.js"
+  },
+  "devDependencies": {
+    "style-dictionary": "^5.5.0"
+  }
+}
