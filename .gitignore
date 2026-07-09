@@ -6,3 +6,6 @@ src/styles/tokens.css
 
 # Claude Code local tooling
 .claude/
+
+*storybook.log
+storybook-static
